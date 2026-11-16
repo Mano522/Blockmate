@@ -15,8 +15,16 @@ chmod +x /Users/manojkumark/Documents/BlockMate/start-services.sh
 Then in another terminal, start the frontend:
 ```bash
 cd /Users/manojkumark/Documents/BlockMate
-npm run dev
+npm run dev:frontend
 ```
+
+The backend runs independently on `http://localhost:8000`. To start both development
+servers together instead, run `npm run dev` from the project root. The frontend sends
+`/api/v1` and `/uploads` requests through Vite's localhost proxy.
+
+Set `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, and `CLOUDINARY_API_SECRET` in
+`backend/.env` to enable Cloudinary uploads. Local disk uploads are used when Cloudinary
+is not configured or unavailable.
 
 ---
 

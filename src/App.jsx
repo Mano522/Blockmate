@@ -32,7 +32,6 @@ function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/forgot-password" element={<ForgotPassword />} />
-
           <Route element={<PrivateLayout />}>
             <Route path="/home" element={<Home />} />
             <Route path="/setting" element={<Setting />} />
